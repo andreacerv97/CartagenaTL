@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2025-09-07 09:25:08 by Eclipse SUMO GUI Version 1.21.0
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="C:\Users\Andrea\Sumo\CartagenaTL\sumo\cartagenaTL_websterBASE.net.xml"/>
+        <route-files value="C:\Users\Andrea\Sumo\CartagenaTL\sumo\webster.rou.xml"/>
+    </input>
+
+    <output>
+        <queue-output value="C:\Users\Andrea\Sumo\CartagenaTL\sumo\../runs/eval/webster/queue.xml"/>
+        <queue-output.period value="60"/>
+        <summary-output value="C:\Users\Andrea\Sumo\CartagenaTL\sumo\../runs/eval/webster/summary.xml"/>
+        <tripinfo-output value="C:\Users\Andrea\Sumo\CartagenaTL\sumo\../runs/eval/webster/tripinfo.xml"/>
+    </output>
+
+    <time>
+        <begin value="0"/>
+        <end value="86400"/>
+        <step-length value="1"/>
+    </time>
+
+    <report>
+        <verbose value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+</sumoConfiguration>
+-->
+
+<summary xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/summary_file.xsd">
+</summary>

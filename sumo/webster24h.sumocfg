@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+  <input>
+    <net-file value="cartagenaTL_websterBASE.net.xml" />
+    <route-files value="webster.rou.xml" />
+    <!-- your 24h routes -->
+  </input>
+  <time>
+    <begin value="0" />
+    <end value="86400" />
+    <!-- 24h -->
+    <step-length value="1" />
+  </time>
+  <output>
+    <tripinfo-output value="../runs/eval/webster/tripinfo.xml" />
+    <summary-output value="../runs/eval/webster/summary.xml" />
+    <queue-output value="../runs/eval/webster/queue.xml" />
+    <queue-output.period value="60" />
+  </output>
+  <report>
+    <no-step-log value="true" />
+    <verbose value="true" />
+  </report>
+</configuration>

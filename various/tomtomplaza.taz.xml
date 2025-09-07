@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<tazs>
+  <taz id="GATE_VICTOR_BELTRI">
+    <tazSource id="E10" weight="3" />
+    <tazSink id="E9" weight="3" />
+  </taz>
+  <taz id="GATE_PERAL">
+    <tazSource id="1097371039" weight="3" />
+    <tazSink id="-1097371039" weight="3" />
+  </taz>
+  <taz id="GATE_COLON">
+    <tazSource id="E5" weight="2" />
+    <tazSink id="E1" weight="2" />
+  </taz>
+  <taz id="GATE_SEBASTIAN">
+    <tazSource id="E8" weight="3" />
+    <tazSink id="E7" weight="3" />
+  </taz>
+  <taz id="GATE_CARTAGONOVA">
+    <tazSource id="352617009#0" weight="2" />
+    <tazSink id="352617272" weight="2" />
+  </taz>
+  <taz id="GATE_MUELLE">
+    <tazSource id="360312872" weight="3" />
+    <tazSink id="267980927#0" weight="3" />
+  </taz>
+  <taz id="GATE_BUS">
+    <tazSource id="E41" weight="3" />
+    <tazSink id="E46" weight="3" />
+  </taz>
+  <taz id="GATE_AUTOVIA">
+    <tazSource id="106569512#0" weight="3" />
+    <tazSink id="1096293098#0" weight="3" />
+  </taz>
+  <taz id="TAZ_CORTEINGLES" edges="250461567 365920272 363121250 362670555 362670264#0 362670264#1 241764805#1" />
+  <taz id="TAZ_JUNCOS" edges="365881372 365925806#0 365925806#3 337971450#0 346983041#8 363121250" />
+  <taz id="TAZ_MARISTAS" edges="220944017#0 488411483#0 259232506#0 346974916#0 346983046#0 -78415768 33770043 -241772637#2" />
+  <taz id="TAZ_ATLETISMO" edges="365924378#0 220941840#0 220943888#0 220943888#4 241772637#0 1097413886 1097845259#0 346843200#0 346890014#1 346890014#3" />
+  <taz id="TAZ_CARMELITAS" edges="248086044#3 1100754343 299448910#0 299448910#4 299448910#14 346933065#0 E6 241762899#0 1100754355" />
+  <taz id="TAZ_PAZ" edges="248086044#10 294259963#0 294259963#5 362670414 346983041#8 337971450#9 337971450#19 " />
+  <taz id="TAZ_CENTRO" edges="241762908#0 60448063#0 259232505#0 330776733#0 336676903#0 E48 366042737 360326343 241765408 241764817 23161127 -E0 -347303801 -464105795 146412540 276586343 146412538 158710476 347903044 1091830088 61494300 -354300053 " />
+  <taz id="TAZ_BASILIO" edges="365927568#15 365927568#9 " />
+  <taz id="TAZ_DUQUE" edges="365930878 365927568#3 " />
+</tazs>

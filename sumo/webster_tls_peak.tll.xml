@@ -1,0 +1,133 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<tls><tlLogic id="alameda" type="static" programID="webster_peak" offset="0">
+    <phase duration="17.3" state="GGGGrrrrGrrGGGGGGGGGGGrrrGGG"/>
+    <phase duration="14.0" state="yyyyrrrrGrryyyyyGGGGGGrrryyy"/>
+    <phase duration="14.7" state="rrrrGGGGGGGrrrrrGGGGGGGGGrrr"/>
+    <phase duration="14.0" state="rrrryyyyGyyrrrrrGGGGGGyyyrrr"/>
+  </tlLogic>
+  <tlLogic id="bastarreche" type="static" programID="webster_peak" offset="0">
+    <phase duration="20.1" state="rGGGrG"/>
+    <phase duration="16.1" state="ryyGrG"/>
+    <phase duration="16.1" state="rrrGrG"/>
+    <phase duration="16.1" state="GrrGrG"/>
+    <phase duration="10.5" state="yrrGry"/>
+    <phase duration="10.5" state="rrrGrr"/>
+    <phase duration="20.1" state="rGGGGr"/>
+    <phase duration="10.5" state="rGrGyr"/>
+  </tlLogic>
+  <tlLogic id="carmelitas" type="static" programID="webster_peak" offset="0">
+    <phase duration="17.7" state="GGGGGrrr"/>
+    <phase duration="3.0" state="yyyyyrrr"/>
+    <phase duration="1.0" state="rrrrrrrr"/>
+    <phase duration="29.0" state="rrrrrGGG"/>
+    <phase duration="3.0" state="rrrrryyy"/>
+    <phase duration="1.0" state="rrrrrrrr"/>
+  </tlLogic>
+  <tlLogic id="cartagonova" type="static" programID="webster_peak" offset="0">
+    <phase duration="18.2" state="rrrrrGGGGGrrrGGGGGGGGGrrrrrGrrrGGGGG"/>
+    <phase duration="3.0" state="rrrrryyyyyrrryyyyyyyyyrrrrryrrryyyyy"/>
+    <phase duration="1.0" state="rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr"/>
+    <phase duration="15.3" state="GGGGGrrrrGGGGrrrrrrrrrGGGGGGGGGrrrrr"/>
+    <phase duration="3.0" state="yyyyyrrrryyyyrrrrrrrrryyyyyyyyyrrrrr"/>
+    <phase duration="1.0" state="rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr"/>
+  </tlLogic>
+  <tlLogic id="chepi" type="static" programID="webster_peak" offset="0">
+    <phase duration="35.5" state="rrrrGGGGGrrrrrrrrGGGGGrrrr"/>
+    <phase duration="3.0" state="rrrryyyyyrrrrrrrryyyyyrrrr"/>
+    <phase duration="1.0" state="rrrrrrrrrrrrrrrrrrrrrrrrrr"/>
+    <phase duration="48.5" state="GGGGrrrrrGGGGGGGGrrrrrGGGG"/>
+    <phase duration="3.0" state="yyyyrrrrryyyyyyyyrrrrryyyy"/>
+    <phase duration="1.0" state="rrrrrrrrrrrrrrrrrrrrrrrrrr"/>
+  </tlLogic>
+  <tlLogic id="dgt" type="static" programID="webster_peak" offset="0">
+    <phase duration="10.0" state="GGGggrrrrGGGggrrrr"/>
+    <phase duration="3.0" state="yyyyyrrrryyyyyrrrr"/>
+    <phase duration="1.0" state="rrrrrrrrrrrrrrrrrr"/>
+    <phase duration="14.4" state="rrrrrGGggrrrrrGGgg"/>
+    <phase duration="3.0" state="rrrrryyyyrrrrryyyy"/>
+    <phase duration="1.0" state="rrrrrrrrrrrrrrrrrr"/>
+  </tlLogic>
+  <tlLogic id="juan23" type="static" programID="webster_peak" offset="0">
+    <phase duration="24.7" state="GGGrrrrrrrGGGGGrrrrrrrGG"/>
+    <phase duration="3.0" state="yyyrrrrrrryyyyyrrrrrrryy"/>
+    <phase duration="1.0" state="rrrrrrrrrrrrrrrrrrrrrrrr"/>
+    <phase duration="32.4" state="rrrGGGGGGGrrrrrGGGGGGGrr"/>
+    <phase duration="3.0" state="rrryyyyyyyrrrrryyyyyyyrr"/>
+    <phase duration="1.0" state="rrrrrrrrrrrrrrrrrrrrrrrr"/>
+  </tlLogic>
+  <tlLogic id="maristas" type="static" programID="webster_peak" offset="0">
+    <phase duration="17.8" state="rrrGGGgrrrGGGg"/>
+    <phase duration="3.0" state="rrryyyyrrryyyy"/>
+    <phase duration="25.3" state="GGgrrrrGGgrrrr"/>
+    <phase duration="12.5" state="yygrrrryygrrrr"/>
+    <phase duration="12.5" state="rrGrrrrrrGrrrr"/>
+    <phase duration="3.0" state="rryrrrrrryrrrr"/>
+  </tlLogic>
+  <tlLogic id="parquem" type="static" programID="webster_peak" offset="0">
+    <phase duration="11.3" state="rrGGGGGg"/>
+    <phase duration="3.0" state="rryyyyyy"/>
+    <phase duration="1.0" state="rrrrrrrr"/>
+    <phase duration="18.6" state="GGGrrrrr"/>
+    <phase duration="3.0" state="yyyrrrrr"/>
+    <phase duration="1.0" state="rrrrrrrr"/>
+  </tlLogic>
+  <tlLogic id="plazaesp" type="static" programID="webster_peak" offset="0">
+    <phase duration="14.4" state="GrrGrG"/>
+    <phase duration="14.4" state="yrryrG"/>
+    <phase duration="14.4" state="rrrrrG"/>
+    <phase duration="14.4" state="rGGrrG"/>
+    <phase duration="12.5" state="rGyrry"/>
+    <phase duration="12.5" state="rGrrrr"/>
+    <phase duration="14.4" state="rGrGGr"/>
+    <phase duration="11.4" state="ryrGyr"/>
+    <phase duration="11.4" state="rrrGrr"/>
+  </tlLogic>
+  <tlLogic id="puerto" type="static" programID="webster_peak" offset="0">
+    <phase duration="11.1" state="GGGGGrr"/>
+    <phase duration="3.0" state="yyyyyrr"/>
+    <phase duration="1.0" state="rrrrrrr"/>
+    <phase duration="18.9" state="rrrrrGG"/>
+    <phase duration="3.0" state="rrrrryy"/>
+    <phase duration="1.0" state="rrrrrrr"/>
+  </tlLogic>
+  <tlLogic id="poli" type="static" programID="webster_peak" offset="0">
+    <phase duration="14.4" state="rrrrGGGgGGgg"/>
+    <phase duration="10.0" state="rrrrGyyyyyyy"/>
+    <phase duration="10.0" state="rrrrGrrrrrrr"/>
+    <phase duration="10.0" state="GGGgGrrrrrrr"/>
+    <phase duration="10.0" state="yyyyGrrrrrrr"/>
+    <phase duration="10.0" state="rrrrGrrrrrrr"/>
+  </tlLogic>
+  <tlLogic id="rv1" type="static" programID="webster_peak" offset="0">
+    <phase duration="22.8" state="GGggGGGrrrr"/>
+    <phase duration="3.0" state="yyyyyyyrrrr"/>
+    <phase duration="1.0" state="rrrrrrrrrrr"/>
+    <phase duration="20.3" state="rrrrrrrGGGG"/>
+    <phase duration="3.0" state="rrrrrrryyyy"/>
+    <phase duration="1.0" state="rrrrrrrrrrr"/>
+  </tlLogic>
+  <tlLogic id="rv2" type="static" programID="webster_peak" offset="0">
+    <phase duration="19.5" state="GGGrrrrGGgg"/>
+    <phase duration="3.0" state="yyyrrrryyyy"/>
+    <phase duration="1.0" state="rrrrrrrrrrr"/>
+    <phase duration="20.8" state="rrrGGGGrrrr"/>
+    <phase duration="3.0" state="rrryyyyrrrr"/>
+    <phase duration="1.0" state="rrrrrrrrrrr"/>
+  </tlLogic>
+  <tlLogic id="rv3" type="static" programID="webster_peak" offset="0">
+    <phase duration="14.8" state="GGGrrGGGrrrrrrrGGGGrrrrGGGG"/>
+    <phase duration="3.0" state="yyyrryyyrrrrrrryyyyrrrryyyy"/>
+    <phase duration="1.0" state="rrrrrrrrrrrrrrrrrrrrrrrrrrr"/>
+    <phase duration="14.8" state="rrrGGrrrGGGGGGGrrrrGGGGrrrr"/>
+    <phase duration="3.0" state="rrryyrrryyyyyyyrrrryyyyrrrr"/>
+    <phase duration="1.0" state="rrrrrrrrrrrrrrrrrrrrrrrrrrr"/>
+  </tlLogic>
+  <tlLogic id="snoopy" type="static" programID="webster_peak" offset="0">
+    <phase duration="17.9" state="GGgGGGrrrr"/>
+    <phase duration="3.0" state="yyyyyyrrrr"/>
+    <phase duration="1.0" state="rrrrrrrrrr"/>
+    <phase duration="23.7" state="rrrrrrGGGG"/>
+    <phase duration="3.0" state="rrrrrryyyy"/>
+    <phase duration="1.0" state="rrrrrrrrrr"/>
+  </tlLogic>
+</tls>

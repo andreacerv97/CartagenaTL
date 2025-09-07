@@ -1,0 +1,2 @@
+throughput,travel_time_mean,travel_time_median,waiting_time_mean,waiting_time_median,stops_mean,queue_mean,queue_p95,queue_max,mean_speed_mean
+1490.0,212.84228187919464,210.0,57.22147651006711,45.0,1.791275167785235,25.179166666666667,50.0,79.0,8.254735351752679
